@@ -1,0 +1,189 @@
+{
+    "final_score": "86.21%",
+    "passed": 25,
+    "total": 29,
+    "details": [
+        {
+            "id": "q01",
+            "passed": true,
+            "missing_words": [],
+            "answer": "The Nova Phone X1 has a battery capacity of 5000mAh and supports 65W fast charging. (source: knowledge-base\\products\\nova_phone_x1.md)"
+        },
+        {
+            "id": "q02",
+            "passed": true,
+            "missing_words": [],
+            "answer": "The base configuration of the Nova Laptop Pro 14, which includes 16GB of RAM and 512GB of storage, costs $1,799. (source: knowledge-base\\products\\nova_laptop_pro.md)"
+        },
+        {
+            "id": "q03",
+            "passed": true,
+            "missing_words": [],
+            "answer": "The Nova Earbuds 2 support the following audio codecs: SBC, AAC, LDAC, and NovaLossless (source: knowledge-base\\products\\nova_earbuds.md)."
+        },
+        {
+            "id": "q04",
+            "passed": true,
+            "missing_words": [],
+            "answer": "No, the Nova Watch Series 3 has limited iOS compatibility, specifically supporting only notifications. It is designed for seamless integration with the Nova Phone X1 and requires an Android 11+ device or a Nova Phone X1 for full functionality (source: knowledge-base\\products\\nova_smartwatch.md)."
+        },
+        {
+            "id": "q05",
+            "passed": true,
+            "missing_words": [],
+            "answer": "Standard shipping within the continental US takes 3-5 business days. Standard shipping is free on orders over $50; otherwise, it costs $5.99. (source: knowledge-base\\faqs\\shipping.md)"
+        },
+        {
+            "id": "q06",
+            "passed": false,
+            "missing_words": [
+                "non-returnable"
+            ],
+            "answer": "No, earbuds and earphones cannot be returned once the seal has been broken, due to hygiene reasons (source: knowledge-base\\faqs\\returns.md)."
+        },
+        {
+            "id": "q07",
+            "passed": true,
+            "missing_words": [],
+            "answer": "TechNova supports the following two-factor authentication (2FA) methods: \n- SMS code (less secure but easy)\n- Authenticator app (recommended)\n- Hardware security key (FIDO2) \n(source: knowledge-base\\faqs\\account.md)"
+        },
+        {
+            "id": "q08",
+            "passed": true,
+            "missing_words": [],
+            "answer": "The return window for NovaCare+ members is 45 days, beginning on the date of delivery as recorded by the shipping carrier. (source: knowledge-base\\policies\\return_policy.md)"
+        },
+        {
+            "id": "q09",
+            "passed": true,
+            "missing_words": [],
+            "answer": "You can add NovaCare+ to your product within 60 days of the original product purchase. (source: knowledge-base\\policies\\warranty_policy.md)"
+        },
+        {
+            "id": "q10",
+            "passed": false,
+            "missing_words": [
+                "72 hours"
+            ],
+            "answer": "I don't know. I do not have that information, and I cannot answer."
+        },
+        {
+            "id": "q11",
+            "passed": true,
+            "missing_words": [],
+            "answer": "Yes, your battery qualifies for a warranty replacement if it holds 75% capacity after 8 months. According to the warranty policy, a battery that falls below 80% of its original capacity within the warranty period is covered. Since your battery is at 75%, which is below the 80% threshold, you are eligible for a warranty replacement. (source: knowledge-base\\policies\\warranty_policy.md)"
+        },
+        {
+            "id": "q12",
+            "passed": true,
+            "missing_words": [],
+            "answer": "No, the customer in ticket 004 was not covered for the cracked screen on their Nova Watch Series 3. The cracked glass was classified as **physical damage**, which is NOT covered under the standard 1-year warranty. The customer did NOT have NovaCare+, which would have provided a $29 screen-repair fee. The customer had to pay $189 out-of-pocket for the repair (source: knowledge-base\\support_tickets\\ticket_004.md)."
+        },
+        {
+            "id": "q13",
+            "passed": true,
+            "missing_words": [],
+            "answer": "In ticket 003, TechNova handled the lost laptop shipment by reshipping a replacement laptop via overnight shipping at no extra cost to the customer. They also refunded the $14.99 express shipping fee as compensation. The customer received the replacement laptop in 2 days. Additionally, TechNova filed the carrier claim themselves to avoid inconveniencing the customer, which is now their standard practice for packages lost in transit. (source: knowledge-base\\support_tickets\\ticket_003.md)"
+        },
+        {
+            "id": "q14",
+            "passed": true,
+            "missing_words": [],
+            "answer": "TechNova is headquartered in Austin, Texas, USA. The company was founded in 2018. (source: knowledge-base\\company\\about.md)"
+        },
+        {
+            "id": "q15",
+            "passed": true,
+            "missing_words": [],
+            "answer": "The phone number for NovaCare+ members' dedicated 24/7 priority line is 1-800-NOVA-CARE. The average response time is under 2 minutes. (source: knowledge-base\\company\\contact.md)"
+        },
+        {
+            "id": "q16",
+            "passed": true,
+            "missing_words": [],
+            "answer": "I don't know. I do not have that information, and I cannot answer. (source: none)"
+        },
+        {
+            "id": "q17",
+            "passed": true,
+            "missing_words": [],
+            "answer": "The Nova Tablet 11 with 256GB Wi-Fi costs $579. The stylus compatible with this device is called the Nova Pen 2, which is sold separately for $99. (source: knowledge-base\\products\\nova_tablet.md)"
+        },
+        {
+            "id": "q18",
+            "passed": true,
+            "missing_words": [],
+            "answer": "The power output of the Nova Sound Max speaker is 90W. (source: knowledge-base\\products\\nova_speaker.md)"
+        },
+        {
+            "id": "q19",
+            "passed": true,
+            "missing_words": [],
+            "answer": "In the US, TechNova offers financing options through Klarna and Affirm for orders $500 and above. Klarna provides 4 interest-free installments, while Affirm offers 3-, 6-, or 12-month plans with an APR shown at checkout. Both options involve a soft credit check that does not affect your credit score. (source: knowledge-base\\faqs\\payments.md)"
+        },
+        {
+            "id": "q20",
+            "passed": true,
+            "missing_words": [],
+            "answer": "To force restart your Nova Phone X1 if it won't turn on, press and hold the Power + Volume Down buttons simultaneously for 10 seconds. (source: knowledge-base\\faqs\\troubleshooting.md)"
+        },
+        {
+            "id": "q21",
+            "passed": true,
+            "missing_words": [],
+            "answer": "TechNova guarantees software updates for at least 5 years from the product's launch date. This includes both feature updates and security patches. (source: knowledge-base\\faqs\\software_updates.md)"
+        },
+        {
+            "id": "q22",
+            "passed": false,
+            "missing_words": [
+                "cannot"
+            ],
+            "answer": "No, TechNova does not ship to Russia. According to the shipping policy, shipping to Russia and Belarus has been suspended since 2022 (source: knowledge-base\\policies\\shipping_policy.md)."
+        },
+        {
+            "id": "q23",
+            "passed": true,
+            "missing_words": [],
+            "answer": "The minimum age to create a TechNova account is 13 years old. Some services, however, require users to be 18 or older. (source: knowledge-base\\policies\\terms_of_service.md)"
+        },
+        {
+            "id": "q24",
+            "passed": true,
+            "missing_words": [],
+            "answer": "The NovaOS update that introduced the NovaAssist on-device AI feature is NovaOS 5.2. (source: knowledge-base\\release_notes\\novaos_5_2.md)"
+        },
+        {
+            "id": "q25",
+            "passed": true,
+            "missing_words": [],
+            "answer": "In NovaWatch OS 4.1, the new workout types added are: **Pilates**, **HIIT Cooldown**, and **Tai Chi**. \n(source: knowledge-base\\release_notes\\novawatch_os_4_1.md)"
+        },
+        {
+            "id": "q26",
+            "passed": true,
+            "missing_words": [],
+            "answer": "The root cause of the stylus issue in ticket 005 was a known issue with NovaOS Tab 3 version 3.4.1 that affected a subset of stylus drivers. The customer's Nova Pen 2 stylus stopped working with their Nova Tablet 11 after a recent NovaOS Tab 3 update. The pen showed in Bluetooth settings but pressure sensitivity didn't work in any app. \n\nThe issue was resolved by walking the customer through manually checking for updates (Settings > System > Software Update > Check Now) and installing the hotfix (3.4.2). After installing 3.4.2 and restarting both the tablet and pen, full functionality returned. \n(source: knowledge-base\\support_tickets\\ticket_005.md)"
+        },
+        {
+            "id": "q27",
+            "passed": true,
+            "missing_words": [],
+            "answer": "Yes, the warranty on a Nova Laptop is honored internationally. TechNova provides an International Limited Warranty on all laptops. This means that if you purchase a Nova Laptop in one country and then relocate to another, your warranty will still be valid. (source: knowledge-base\\support_tickets\\ticket_008.md)"
+        },
+        {
+            "id": "q28",
+            "passed": false,
+            "missing_words": [
+                "Scope 3"
+            ],
+            "answer": "TechNova aims to be carbon-neutral across its entire supply chain by **2030** (source: knowledge-base\\company\\sustainability.md)."
+        },
+        {
+            "id": "q29",
+            "passed": true,
+            "missing_words": [],
+            "answer": "TechNova employees receive a 30% discount on all Nova products. (source: knowledge-base\\company\\careers.md)"
+        }
+    ]
+}

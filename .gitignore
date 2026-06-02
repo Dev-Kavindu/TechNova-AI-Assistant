@@ -1,0 +1,129 @@
+################################
+# Environment Files
+################################
+.env
+.env.local
+.env.*.local
+.env.production
+
+################################
+# Python - Virtual Environments
+################################
+venv/
+env/
+ENV/
+.venv
+.python-version
+
+################################
+# Python - Cache & Build
+################################
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.egg
+*.egg-info/
+dist/
+build/
+*.egg-info
+.pytest_cache/
+.coverage
+htmlcov/
+*.o
+*.so
+*.dll
+*.dylib
+
+################################
+# Node.js / Frontend
+################################
+node_modules/
+npm-debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+.next/
+out/
+
+################################
+# IDEs & Editors
+################################
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+*.iml
+
+################################
+# OS Temporary Files
+################################
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+
+################################
+# Project-Specific Ignores
+################################
+
+# Ignore zip folder completely
+/zip/
+
+# Ignore notebooks guidance folder
+notebooks/guidance/
+
+# Vector Database Storage Files
+#*.sqlite
+#*.sqlite3
+#*.db
+#chroma.sqlite3
+chroma/
+faiss_index
+faiss_index.*
+milvus_data/
+weaviate_data/
+#*.vectordb
+
+# Local vector DB folder
+#notebooks/my_assignment_vector_db/
+
+################################
+# Logs
+################################
+*.log
+logs/
+*.log.*
+
+################################
+# System Files
+################################
+.AppleDouble
+.LSOverride
+$RECYCLE.BIN/
+
+################################
+# Misc
+################################
+.cache/
+.venv.bak/
+*.bak
+*.backup
+*~
+.directory
