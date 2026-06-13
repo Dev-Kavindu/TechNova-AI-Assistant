@@ -13,7 +13,15 @@ from engine import answer_question
 import uvicorn
 from typing import List, Optional
 
-app = FastAPI()
+# උඩින් තියෙන imports ටික එහෙමම තියෙන්න දෙන්න
+
+# මෙතන බලන්න - root_path එක එකතු කළා
+app = FastAPI(
+    title="My AI Assignment API",
+    root_path="/api", 
+    docs_url="/docs",
+    openapi_url="/openapi.json"
+)
 
 # Configure CORS for development and production
 app.add_middleware(
