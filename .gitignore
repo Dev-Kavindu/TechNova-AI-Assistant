@@ -127,3 +127,7 @@ $RECYCLE.BIN/
 *.backup
 *~
 .directory
+
+
+# Docker build wheels
+backend/wheels/

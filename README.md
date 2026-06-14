@@ -55,13 +55,13 @@ The knowledge base is organized as follows:
 
 ## Evaluation Results
 
-- **Final RAG Score:** 93.10% (27/29 Passed)
+- **Final RAG Score:** 82.75% (25/29 Passed)
 - **Evaluation Date:** May 30, 2026
 - **Evaluation Method:** Automated rubric-based testing using `eval_results.json` and must-mention term validation. Each answer was checked for correctness, required keyword presence, and proper source citation.
 
 **Summary:**
 - The RAG system was evaluated using a set of 29 questions covering all major categories.
-- Out of 29 questions, 27 were answered correctly according to the rubric and must-mention criteria.
+- Out of 29 questions, 25 were answered correctly according to the rubric and must-mention criteria.
 - The system demonstrates strong grounding, accurate citation, and robust category filtering.
 - Two questions did not fully meet the must-mention requirements, indicating minor areas for improvement in context extraction or answer formulation.
 
